@@ -2,7 +2,7 @@ issuez-mirror 1
 url forgejo:JanBeelte/issuez-test
 host codeberg.org
 account JanBeelte 587696
-cursor 1795975795
+cursor 1795976134
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 8395078
  title dbc183cdecfceb3ddbfae639faf9b009
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -239,3 +239,39 @@ issue 0663c1cd-3812-4b80-adb2-ea2207138d19 34 8395282
  labels desktop
  assignees
  milestone Desktop%20port
+issue 145d54c5-134f-4f30-a9c0-1570962d7c70 35 8395315
+ title 095a9deee9d2858b6fc1d773a32fd7b5
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels maintenance
+ assignees
+issue b9a623e9-168b-4ab3-80bd-672dc0154adb 36 8395318
+ title 1d34e676265e6d433fe0924b695e2882
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels maintenance
+ assignees
+issue c41464a3-a9e6-401b-b9c6-fa981f1617a8 37 8395321
+ title d81d64a8fdbfb4b7fda8f12e63740708
+ body 4340638dc312055dd69e803b3ec58502
+ state open
+ labels bug
+ assignees
+ milestone someday
+issue f28a6b38-d3b2-4e58-8465-a20377aefd37 38 8395324
+ title 0567d1e5ba8765240691f90815d72ae5
+ body ba042739e2ffa971639a1010da5d0c46
+ state open
+ labels research
+ assignees
+issue d6c14e51-e615-4bcf-bcbd-1281fad189f3 39 8395327
+ title a8099e9b5f2523f1272d75b5b2f1e93f
+ body 2cc05e11d961f2a5e206edc9024cb516
+ state open
+ labels docs
+ assignees
+ comment 58869f0a096c05851e68a68d695ad132bb080f40 28780627 29ea123c01173c39e3d0a950a885c021
+ comment 5df9829c1536521a4f749412b99d771d05baa75f 28780630 ba43c1eff421e57b07bfa6ad4350e4c2
+ comment a8ea1ba43945c6a4fe9dbf67caa354f70ae5d3fd 28780633 ab58d3ac99863c10b7e143c80cddf33b
+ comment c5d18b989f0eb01660417dfa811a96c110fbbb27 28780636 e3d90909017475d2761eb52e167a0b4c
+ comment d06dde6d1d0434318cf52d4a32bb4bb07894eda3 28780639 3ac67cc40da5f0d3ef82e924dbd68d59
