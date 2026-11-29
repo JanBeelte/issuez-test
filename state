@@ -189,3 +189,129 @@ issue ccf4f91e-79b2-4239-b0c7-af18a5df9aed 34 6682195786
  assignees
  milestone v1.0%20Launch
  seen 1795975358 0
+issue 5ffb2ef9-8351-4544-8876-687b8559086b 23 0
+ title dbc183cdecfceb3ddbfae639faf9b009
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels web
+ assignees
+ milestone v0.9%20Preview
+ seen 1795975335 0
+issue e03b2cbf-9ac9-4c84-833b-22dab7f90e99 24 0
+ title cc605b062ffe5f9a6e8254e345cb9450
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels web
+ assignees
+ milestone v0.9%20Preview
+ seen 1795975338 0
+issue f63d2fd1-05f5-40c1-bab7-e923534e1027 25 0
+ title 586a55597d96df16ef47ff1f4fa93d6b
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels viewer
+ assignees
+ milestone v0.9%20Preview
+ seen 1795975341 0
+issue 395bb417-3aac-47fe-968d-bb7a168f0a6f 26 0
+ title 99bccf853088a30f8c9ff1c14c0f4af4
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels import
+ assignees
+ seen 1795975344 0
+issue 9dead35c-7f4e-4079-ab4c-f78708235455 27 0
+ title bffd11bf9a0fb25d557d5a82d6bae99d
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels performance
+ assignees
+ seen 1795975347 0
+issue 49d76015-1bda-40f4-b65d-a306afc2a991 35 0
+ title 86d5c5e3c493aad1dc6ede903227b425
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975360 0
+issue 588d1368-562a-48e0-bbbe-37519855b8bb 36 0
+ title e9bef0b0f3c25e6eaf3a754817a8b4f6
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975362 0
+issue eea2e311-3fb7-47a8-aa65-7c4883f79e48 37 0
+ title 9b7878aef90b527c22be169ed4ab97a5
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975365 0
+issue f12c20be-7514-4d33-ac74-687ab3aee09e 38 0
+ title 7b4f1316afdedc3cc2ab53efb7085647
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975367 0
+issue 0cac4222-35e3-40e1-8768-1f2f2c8963d9 39 0
+ title 36931f479597e9f2f0486c0a07f9ff39
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975369 0
+issue a8669532-481a-4ad6-a70a-31b6ce8d23a3 1 0
+ title 56244b12a99280f9174ced62cb16167a
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975198 0
+issue ca32c1df-5e12-4745-8766-91e69837fd9a 2 0
+ title 7e2cf2ea6922c86acdf17b48f9e1b498
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels privacy
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975201 0
+issue dc157af5-36b3-4615-afe6-973c7aeab012 3 0
+ title d0760e236a570792e6206653520a00b2
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975204 0
+issue 6a4b5852-8071-4e93-b152-e02ea5bfbfad 4 0
+ title b749e205302cc21952a1e9646569ca0a
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+ seen 1795975208 0
+issue 4cfcf83c-d381-4fd7-9f57-ac97efa8756a 12 0
+ title 671f5d0a7e39aa8392318536d1b8b39d
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels bug
+ assignees
+ milestone Beta%20feedback
+ seen 1795975225 0
+issue 5c0066b4-4709-49cc-b57a-ae783927a5f6 13 0
+ title 06c823c53ed13463cf1f305e5f0e6c86
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels
+ assignees
+ milestone Beta%20feedback
+ seen 1795975227 0
