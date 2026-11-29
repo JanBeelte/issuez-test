@@ -2,7 +2,7 @@ issuez-mirror 1
 url forgejo:JanBeelte/issuez-test
 host codeberg.org
 account JanBeelte 587696
-cursor 1795975181
+cursor 1795975795
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 8395078
  title dbc183cdecfceb3ddbfae639faf9b009
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -120,3 +120,122 @@ issue 0cac4222-35e3-40e1-8768-1f2f2c8963d9 17 8395126
  labels ui
  assignees
  milestone v1.0%20Launch
+issue a8669532-481a-4ad6-a70a-31b6ce8d23a3 18 8395219
+ title 56244b12a99280f9174ced62cb16167a
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+issue ca32c1df-5e12-4745-8766-91e69837fd9a 19 8395222
+ title 7e2cf2ea6922c86acdf17b48f9e1b498
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels privacy
+ assignees
+ milestone v1.0%20Launch
+issue dc157af5-36b3-4615-afe6-973c7aeab012 20 8395225
+ title d0760e236a570792e6206653520a00b2
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+issue 6a4b5852-8071-4e93-b152-e02ea5bfbfad 21 8395228
+ title b749e205302cc21952a1e9646569ca0a
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+issue 78d7bb49-9303-43db-96fa-8fb8b32eba00 22 8395231
+ title ca0a6577430f8a644ea81af37f55ccc7
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+issue 83791571-8f92-4665-94c0-c72ef5c8f14c 23 8395234
+ title 769997b12c51486ff31352ac60fe40dc
+ body 7b8a9074117b8f90d569f4c72e1c0806
+ state open
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+issue 92664cd5-e07a-4319-9d21-a4a9404d5166 24 8395240
+ title cbfc864224dae632e1fe228111b91144
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels stability
+ assignees
+ milestone Beta%20feedback
+ comment a85a22073bf7de3456457eec848adfa185deaea6 28780174 26e6b84e350f6df6efdb234311fc7dda
+issue 9686afed-af57-404c-b7ac-9a09e9365a29 25 8395246
+ title e1eeffd08e26303dbd9a517354c9428d
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+issue a725fed8-1f86-4744-adfd-433a424585b2 26 8395249
+ title fee83c8e6886b6cb5e58653eafb7ed00
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+issue eaaa9990-35e4-423b-95f0-6236aa091aee 27 8395255
+ title 8768eecb78376de71998d347261473ec
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels bug
+ assignees
+ milestone Beta%20feedback
+ comment cc43eeb12162e22633efc77e0b4fc3dc50f74f69 28780225 9b0a1aec26fceeaa61b3df3c662adb80
+issue 1f1e1b4f-d81b-4d3c-8eb2-50768cdb4f4f 28 8395261
+ title d48d5b0cf1ceb7e11d2556771c549d5a
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels docs
+ assignees
+ milestone Docs%20revamp
+issue 4cfcf83c-d381-4fd7-9f57-ac97efa8756a 29 8395264
+ title 671f5d0a7e39aa8392318536d1b8b39d
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels bug
+ assignees
+ milestone Beta%20feedback
+issue 5c0066b4-4709-49cc-b57a-ae783927a5f6 30 8395270
+ title 06c823c53ed13463cf1f305e5f0e6c86
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels
+ assignees
+ milestone Beta%20feedback
+issue b3992de4-4fff-4008-9db9-9c1ff3c8df23 31 8395273
+ title 484ee9bb6e51e328b73f0db584c797bc
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels docs
+ assignees
+ milestone Docs%20revamp
+issue b96834db-db90-45c1-bf3b-c927b9715fe7 32 8395276
+ title 8e7a08115c89e7b7587c1d29215f9cf4
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels docs
+ assignees
+issue dbce4361-4c6d-4e6d-a634-86b7098b061d 33 8395279
+ title 8be492d1e72e659d5cbc341021d99173
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels docs
+ assignees
+issue 0663c1cd-3812-4b80-adb2-ea2207138d19 34 8395282
+ title 147cb2aad4c66d3ebc2fb5bc9f266991
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels desktop
+ assignees
+ milestone Desktop%20port
