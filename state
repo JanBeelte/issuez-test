@@ -2,7 +2,7 @@ issuez-mirror 1
 url github:JanBeelte/issuez-test
 host github.com
 account JanBeelte 114063253
-cursor 1795976175
+cursor 1795981664
 lastrun 1795981655
 issue 78d7bb49-9303-43db-96fa-8fb8b32eba00 5 6682169211
  title ca0a6577430f8a644ea81af37f55ccc7
@@ -205,6 +205,7 @@ issue e03b2cbf-9ac9-4c84-833b-22dab7f90e99 24 0
  assignees
  milestone v0.9%20Preview
  seen 1795975338 0
+ comment 391a4fac00beafc7df5248ff5a012714e3ff133a 7261561220 8eae7cc1780080ad92bfaae125557e59
 issue f63d2fd1-05f5-40c1-bab7-e923534e1027 25 0
  title 586a55597d96df16ef47ff1f4fa93d6b
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -307,3 +308,11 @@ issue 5c0066b4-4709-49cc-b57a-ae783927a5f6 13 0
  assignees
  milestone Beta%20feedback
  seen 1795975227 0
+issue a8669532-481a-4ad6-a70a-31b6ce8d23a3 1 0
+ title 17e4e98b0bd2ef77d3cd1e386383de09
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed completed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795981653 0
