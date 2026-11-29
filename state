@@ -1,0 +1,317 @@
+issuez-mirror 1
+url forgejo:JanBeelte/issuez-test
+host codeberg.org
+account JanBeelte 587696
+cursor 1795976179
+lastrun 1795981520
+issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 8395078
+ title dbc183cdecfceb3ddbfae639faf9b009
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels web
+ assignees
+ milestone v0.9%20Preview
+ seen 1795975391 0
+issue e03b2cbf-9ac9-4c84-833b-22dab7f90e99 2 8395081
+ title cc605b062ffe5f9a6e8254e345cb9450
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels web
+ assignees
+ milestone v0.9%20Preview
+ seen 1795975391 0
+issue f63d2fd1-05f5-40c1-bab7-e923534e1027 3 8395084
+ title 586a55597d96df16ef47ff1f4fa93d6b
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels viewer
+ assignees
+ milestone v0.9%20Preview
+ seen 1795975392 0
+issue 395bb417-3aac-47fe-968d-bb7a168f0a6f 4 8395087
+ title 99bccf853088a30f8c9ff1c14c0f4af4
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels import
+ assignees
+ seen 1795975392 0
+issue 9dead35c-7f4e-4079-ab4c-f78708235455 5 8395090
+ title bffd11bf9a0fb25d557d5a82d6bae99d
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels performance
+ assignees
+ seen 1795975393 0
+issue ddd8d4a6-5d2d-4884-bbb1-4543bf233046 6 8395093
+ title 260a1e306790215aa819ceee78231524
+ body 53e0ae29f013fc5d207b6b67f85a2753
+ state open
+ labels epic
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975393 0
+issue fb897192-ed4f-41d1-9d9f-9a916c8fa23b 7 8395096
+ title bd19587f61c6090c3c1155b298f65f18
+ body b3b8fe62879f64c7631f7eec336012cb
+ state open
+ labels performance
+ assignees
+ seen 1795975393 2
+ comment 92e01ce2bc944153119a4d1b4024e76fe48422e5 28779619 2e1f30eb60f7d4de3b4af78253dd1be9
+ comment b64e557607ab8e0e3e04db6ac181a1095962283e 28779622 e6d058cb1ccb9479b4ca939cb13ab6c1
+issue ff656a3c-46ca-4928-ad8a-4e13b69bca98 8 8395099
+ title 4028777121491c945bbafcbd2f9031da
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels ui
+ assignees
+ seen 1795975395 0
+issue 52f7f0b8-99fe-4245-a44e-3328fd284e1b 9 8395102
+ title 76045a5cc7b3ef8524f8bf7753e0703f
+ body ea4ffdfce5f00e6424cc71b5f0719140
+ state open
+ labels release
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975395 0
+issue 662b1c4c-72ec-4962-b2bb-11e0a8ad5050 10 8395105
+ title 9bb3b71bbe328170922483983b2d06e6
+ body 116ce9c91efe7706d417afeaa35ea8e7
+ state open
+ labels release
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975396 0
+issue 80267c0c-9339-452d-89b9-f117c7ab4e24 11 8395108
+ title 1254829bd9996472de64de2e8c130a27
+ body 4f735a9514976dce412819223a2b758c
+ state open
+ labels docs
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975396 0
+issue ccf4f91e-79b2-4239-b0c7-af18a5df9aed 12 8395111
+ title 3a51af464fb52b7d88d9b935d9116bb9
+ body 36a007048400e1c7e4313992ae4b7c12
+ state open
+ labels stability
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975396 0
+issue 49d76015-1bda-40f4-b65d-a306afc2a991 13 8395114
+ title 86d5c5e3c493aad1dc6ede903227b425
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975397 0
+issue 588d1368-562a-48e0-bbbe-37519855b8bb 14 8395117
+ title e9bef0b0f3c25e6eaf3a754817a8b4f6
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975397 0
+issue eea2e311-3fb7-47a8-aa65-7c4883f79e48 15 8395120
+ title 9b7878aef90b527c22be169ed4ab97a5
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975398 0
+issue f12c20be-7514-4d33-ac74-687ab3aee09e 16 8395123
+ title 7b4f1316afdedc3cc2ab53efb7085647
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975398 0
+issue 0cac4222-35e3-40e1-8768-1f2f2c8963d9 17 8395126
+ title 36931f479597e9f2f0486c0a07f9ff39
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975399 0
+issue a8669532-481a-4ad6-a70a-31b6ce8d23a3 18 8395219
+ title 56244b12a99280f9174ced62cb16167a
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975764 0
+issue ca32c1df-5e12-4745-8766-91e69837fd9a 19 8395222
+ title 7e2cf2ea6922c86acdf17b48f9e1b498
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels privacy
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975765 0
+issue dc157af5-36b3-4615-afe6-973c7aeab012 20 8395225
+ title d0760e236a570792e6206653520a00b2
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+ seen 1795975766 0
+issue 6a4b5852-8071-4e93-b152-e02ea5bfbfad 21 8395228
+ title b749e205302cc21952a1e9646569ca0a
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+ seen 1795975769 0
+issue 78d7bb49-9303-43db-96fa-8fb8b32eba00 22 8395231
+ title ca0a6577430f8a644ea81af37f55ccc7
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+ seen 1795975769 0
+issue 83791571-8f92-4665-94c0-c72ef5c8f14c 23 8395234
+ title 769997b12c51486ff31352ac60fe40dc
+ body 7b8a9074117b8f90d569f4c72e1c0806
+ state open
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+ seen 1795975772 0
+issue 92664cd5-e07a-4319-9d21-a4a9404d5166 24 8395240
+ title cbfc864224dae632e1fe228111b91144
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels stability
+ assignees
+ milestone Beta%20feedback
+ seen 1795975774 1
+ comment a85a22073bf7de3456457eec848adfa185deaea6 28780174 26e6b84e350f6df6efdb234311fc7dda
+issue 9686afed-af57-404c-b7ac-9a09e9365a29 25 8395246
+ title e1eeffd08e26303dbd9a517354c9428d
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+ seen 1795975775 0
+issue a725fed8-1f86-4744-adfd-433a424585b2 26 8395249
+ title fee83c8e6886b6cb5e58653eafb7ed00
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels sharing
+ assignees
+ milestone v1.1%20Sharing
+ seen 1795975777 0
+issue eaaa9990-35e4-423b-95f0-6236aa091aee 27 8395255
+ title 8768eecb78376de71998d347261473ec
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels bug
+ assignees
+ milestone Beta%20feedback
+ seen 1795975778 1
+ comment cc43eeb12162e22633efc77e0b4fc3dc50f74f69 28780225 9b0a1aec26fceeaa61b3df3c662adb80
+issue 1f1e1b4f-d81b-4d3c-8eb2-50768cdb4f4f 28 8395261
+ title d48d5b0cf1ceb7e11d2556771c549d5a
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels docs
+ assignees
+ milestone Docs%20revamp
+ seen 1795975780 0
+issue 4cfcf83c-d381-4fd7-9f57-ac97efa8756a 29 8395264
+ title 671f5d0a7e39aa8392318536d1b8b39d
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels bug
+ assignees
+ milestone Beta%20feedback
+ seen 1795975782 0
+issue 5c0066b4-4709-49cc-b57a-ae783927a5f6 30 8395270
+ title 06c823c53ed13463cf1f305e5f0e6c86
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state closed
+ labels
+ assignees
+ milestone Beta%20feedback
+ seen 1795975783 0
+issue b3992de4-4fff-4008-9db9-9c1ff3c8df23 31 8395273
+ title 484ee9bb6e51e328b73f0db584c797bc
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels docs
+ assignees
+ milestone Docs%20revamp
+ seen 1795975786 0
+issue b96834db-db90-45c1-bf3b-c927b9715fe7 32 8395276
+ title 8e7a08115c89e7b7587c1d29215f9cf4
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels docs
+ assignees
+ seen 1795975787 0
+issue dbce4361-4c6d-4e6d-a634-86b7098b061d 33 8395279
+ title 8be492d1e72e659d5cbc341021d99173
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels docs
+ assignees
+ seen 1795975790 0
+issue 0663c1cd-3812-4b80-adb2-ea2207138d19 34 8395282
+ title 147cb2aad4c66d3ebc2fb5bc9f266991
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels desktop
+ assignees
+ milestone Desktop%20port
+ seen 1795975795 0
+issue 145d54c5-134f-4f30-a9c0-1570962d7c70 35 8395315
+ title 095a9deee9d2858b6fc1d773a32fd7b5
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels maintenance
+ assignees
+ seen 1795976127 0
+issue b9a623e9-168b-4ab3-80bd-672dc0154adb 36 8395318
+ title 1d34e676265e6d433fe0924b695e2882
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels maintenance
+ assignees
+ seen 1795976128 0
+issue c41464a3-a9e6-401b-b9c6-fa981f1617a8 37 8395321
+ title d81d64a8fdbfb4b7fda8f12e63740708
+ body 4340638dc312055dd69e803b3ec58502
+ state open
+ labels bug
+ assignees
+ milestone someday
+ seen 1795976131 0
+issue f28a6b38-d3b2-4e58-8465-a20377aefd37 38 8395324
+ title 0567d1e5ba8765240691f90815d72ae5
+ body ba042739e2ffa971639a1010da5d0c46
+ state open
+ labels research
+ assignees
+ seen 1795976131 0
+issue d6c14e51-e615-4bcf-bcbd-1281fad189f3 39 8395327
+ title a8099e9b5f2523f1272d75b5b2f1e93f
+ body 2cc05e11d961f2a5e206edc9024cb516
+ state open
+ labels docs
+ assignees
+ seen 1795976134 5
+ comment 58869f0a096c05851e68a68d695ad132bb080f40 28780627 29ea123c01173c39e3d0a950a885c021
+ comment 5df9829c1536521a4f749412b99d771d05baa75f 28780630 ba43c1eff421e57b07bfa6ad4350e4c2
+ comment a8ea1ba43945c6a4fe9dbf67caa354f70ae5d3fd 28780633 ab58d3ac99863c10b7e143c80cddf33b
+ comment c5d18b989f0eb01660417dfa811a96c110fbbb27 28780636 e3d90909017475d2761eb52e167a0b4c
+ comment d06dde6d1d0434318cf52d4a32bb4bb07894eda3 28780639 3ac67cc40da5f0d3ef82e924dbd68d59
