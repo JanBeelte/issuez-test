@@ -3,7 +3,7 @@ url github:JanBeelte/issuez-test
 host github.com
 account JanBeelte 114063253
 cursor 1795976175
-lastrun 1795981637
+lastrun 1795981655
 issue 78d7bb49-9303-43db-96fa-8fb8b32eba00 5 6682169211
  title ca0a6577430f8a644ea81af37f55ccc7
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -267,14 +267,6 @@ issue 0cac4222-35e3-40e1-8768-1f2f2c8963d9 39 0
  assignees
  milestone v1.0%20Launch
  seen 1795975369 0
-issue a8669532-481a-4ad6-a70a-31b6ce8d23a3 1 0
- title 56244b12a99280f9174ced62cb16167a
- body e3b0c44298fc1c149afbf4c8996fb924
- state closed completed
- labels ui
- assignees
- milestone v1.0%20Launch
- seen 1795975198 0
 issue ca32c1df-5e12-4745-8766-91e69837fd9a 2 0
  title 7e2cf2ea6922c86acdf17b48f9e1b498
  body e3b0c44298fc1c149afbf4c8996fb924
