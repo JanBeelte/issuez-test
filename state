@@ -1,0 +1,122 @@
+issuez-mirror 1
+url forgejo:JanBeelte/issuez-test
+host codeberg.org
+account JanBeelte 587696
+cursor 1795975181
+issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 8395078
+ title dbc183cdecfceb3ddbfae639faf9b009
+ body 0a838481abe7ee6345650f5da6ac9808
+ state closed
+ labels web
+ assignees
+ milestone v0.9%20Preview
+issue e03b2cbf-9ac9-4c84-833b-22dab7f90e99 2 8395081
+ title cc605b062ffe5f9a6e8254e345cb9450
+ body ee4736a955ed7c96373ff464b102f86a
+ state closed
+ labels web
+ assignees
+ milestone v0.9%20Preview
+issue f63d2fd1-05f5-40c1-bab7-e923534e1027 3 8395084
+ title 586a55597d96df16ef47ff1f4fa93d6b
+ body cb9167643ca84ddc8dd2ea3eab4909d0
+ state closed
+ labels viewer
+ assignees
+ milestone v0.9%20Preview
+issue 395bb417-3aac-47fe-968d-bb7a168f0a6f 4 8395087
+ title 99bccf853088a30f8c9ff1c14c0f4af4
+ body f3730704eee28f70cdf7098613ac5891
+ state closed
+ labels import
+ assignees
+issue 9dead35c-7f4e-4079-ab4c-f78708235455 5 8395090
+ title bffd11bf9a0fb25d557d5a82d6bae99d
+ body e39983920ba5a92a00877c39592908c4
+ state closed
+ labels performance
+ assignees
+issue ddd8d4a6-5d2d-4884-bbb1-4543bf233046 6 8395093
+ title 260a1e306790215aa819ceee78231524
+ body f4367474c28276da2f3c6e5cd57ae6f5
+ state open
+ labels epic
+ assignees
+ milestone v1.0%20Launch
+issue fb897192-ed4f-41d1-9d9f-9a916c8fa23b 7 8395096
+ title bd19587f61c6090c3c1155b298f65f18
+ body fd1abe64439520a90270d02cb9ba0642
+ state open
+ labels performance
+ assignees
+ comment 92e01ce2bc944153119a4d1b4024e76fe48422e5 28779619 0fb823227f6a5d7b63ba59996ba6e285
+ comment b64e557607ab8e0e3e04db6ac181a1095962283e 28779622 f641014638e682c2d6ad5619afa9ea17
+issue ff656a3c-46ca-4928-ad8a-4e13b69bca98 8 8395099
+ title 4028777121491c945bbafcbd2f9031da
+ body 3f481f9fed52f0a46a87a4703b62551a
+ state open
+ labels ui
+ assignees
+issue 52f7f0b8-99fe-4245-a44e-3328fd284e1b 9 8395102
+ title 76045a5cc7b3ef8524f8bf7753e0703f
+ body 3fe1755557567d3ff0205a2455c0c1c1
+ state open
+ labels release
+ assignees
+ milestone v1.0%20Launch
+issue 662b1c4c-72ec-4962-b2bb-11e0a8ad5050 10 8395105
+ title 9bb3b71bbe328170922483983b2d06e6
+ body 37cb2a9af8653670a673e18ddfed47aa
+ state open
+ labels release
+ assignees
+ milestone v1.0%20Launch
+issue 80267c0c-9339-452d-89b9-f117c7ab4e24 11 8395108
+ title 1254829bd9996472de64de2e8c130a27
+ body 21fc198053e9a64ff2a75f6f1c92dbf8
+ state open
+ labels docs
+ assignees
+ milestone v1.0%20Launch
+issue ccf4f91e-79b2-4239-b0c7-af18a5df9aed 12 8395111
+ title 3a51af464fb52b7d88d9b935d9116bb9
+ body 152e83498aa0ba6efba3cd60ca8a1f60
+ state open
+ labels stability
+ assignees
+ milestone v1.0%20Launch
+issue 49d76015-1bda-40f4-b65d-a306afc2a991 13 8395114
+ title 86d5c5e3c493aad1dc6ede903227b425
+ body 4c48f36fc8a4100ba87bc917d575d0e9
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+issue 588d1368-562a-48e0-bbbe-37519855b8bb 14 8395117
+ title e9bef0b0f3c25e6eaf3a754817a8b4f6
+ body e4070a90d23724c686ec3ba4b55581f3
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+issue eea2e311-3fb7-47a8-aa65-7c4883f79e48 15 8395120
+ title 9b7878aef90b527c22be169ed4ab97a5
+ body 4d4b4a68cc052cb54fc70607873b7b9c
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+issue f12c20be-7514-4d33-ac74-687ab3aee09e 16 8395123
+ title 7b4f1316afdedc3cc2ab53efb7085647
+ body 9bb02d54912ef8f330b54d9129f35833
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
+issue 0cac4222-35e3-40e1-8768-1f2f2c8963d9 17 8395126
+ title 36931f479597e9f2f0486c0a07f9ff39
+ body 019d3e4a89fa5f670655219cbafc252a
+ state closed
+ labels ui
+ assignees
+ milestone v1.0%20Launch
