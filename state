@@ -168,7 +168,7 @@ issue a8669532-481a-4ad6-a70a-31b6ce8d23a3 18 8395219
 issue ca32c1df-5e12-4745-8766-91e69837fd9a 19 8395222
  title 7e2cf2ea6922c86acdf17b48f9e1b498
  body e3b0c44298fc1c149afbf4c8996fb924
- state closed
+ state closed not_planned
  labels privacy
  assignees
  milestone v1.0%20Launch
@@ -260,7 +260,7 @@ issue 1f1e1b4f-d81b-4d3c-8eb2-50768cdb4f4f 28 8395261
 issue 4cfcf83c-d381-4fd7-9f57-ac97efa8756a 29 8395264
  title 671f5d0a7e39aa8392318536d1b8b39d
  body e3b0c44298fc1c149afbf4c8996fb924
- state closed
+ state closed duplicate
  labels bug
  assignees
  milestone Beta%20feedback
