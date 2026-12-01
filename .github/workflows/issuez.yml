@@ -55,8 +55,6 @@ jobs:
           issue: ${{ github.event.issue.html_url }}
           tokens: |
             codeberg: ${{ secrets.CODEBERG_TOKEN }}
-          logins: |                      # the token is limited to the repository
-            codeberg: JanBeelte
 
       - name: Codeberg's issue
         if: github.event_name == 'repository_dispatch'
@@ -68,8 +66,6 @@ jobs:
           issue: ${{ github.event.client_payload.issue }}
           tokens: |
             codeberg: ${{ secrets.CODEBERG_TOKEN }}
-          logins: |                      # the token is limited to the repository
-            codeberg: JanBeelte
 
       - name: Hourly, what changed
         if: github.event.schedule == '17 * * * *'
@@ -80,8 +76,6 @@ jobs:
           mode: incremental
           tokens: |
             codeberg: ${{ secrets.CODEBERG_TOKEN }}
-          logins: |                      # the token is limited to the repository
-            codeberg: JanBeelte
 
       - name: Daily, every issue
         if: github.event.schedule == '41 3 * * *'
@@ -92,8 +86,6 @@ jobs:
           mode: full
           tokens: |
             codeberg: ${{ secrets.CODEBERG_TOKEN }}
-          logins: |                      # the token is limited to the repository
-            codeberg: JanBeelte
 
       - name: By hand
         if: github.event_name == 'workflow_dispatch'
@@ -107,5 +99,3 @@ jobs:
           confirm: ${{ inputs.confirm }}
           tokens: |
             codeberg: ${{ secrets.CODEBERG_TOKEN }}
-          logins: |                      # the token is limited to the repository
-            codeberg: JanBeelte
