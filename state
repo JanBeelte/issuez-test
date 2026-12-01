@@ -3,7 +3,7 @@ url forgejo:JanBeelte/issuez-test
 host codeberg.org
 account JanBeelte 587696
 cursor 1796166333
-lastrun 1796052936
+lastrun 1796166547
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 8395078
  title dbc183cdecfceb3ddbfae639faf9b009
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -362,6 +362,7 @@ issue 594bb65e-c75a-4ff0-b122-1521df5943ee 41 8420092
  labels enhancement priority:high status:ready
  assignees
  footer f9f6bcd9885ec3920f4b7d00d1d515f0
+ seen 1796166333 0
 ms 04bd0895-400e-495e-bae7-c59d2b865baf 160330 v0.9%20Preview af04b8781583a853730e9d6b3fdd6e66 2026-10-05 closed
 ms 1699d908-1ed2-48e8-a17f-11d87e8223f1 160345 Desktop%20port 73b56d4a7a5eab8855dc2dc3eea823b8 2027-01-03 closed
 ms 25437658-eead-4e07-a649-685d97bba624 160336 v1.1%20Sharing 6e2d1e3b9c72d06a30da67f118738732 2026-11-09 open
@@ -409,3 +410,4 @@ rel 36 1796052875 - - -
 rel 37 1796052878 - - -
 rel 38 1796052879 - - -
 rel 39 1796052879 - - -
+rel 41 1796166333 - - -
