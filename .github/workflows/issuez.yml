@@ -5,7 +5,9 @@
 # tests.
 name: issuez
 on:
-  issues:
+  issues:                          # what the mirror carries, not pins or types
+    types: [opened, edited, deleted, transferred, closed, reopened, labeled, unlabeled,
+            assigned, unassigned, milestoned, demilestoned, locked, unlocked]
   issue_comment:
   repository_dispatch:             # Codeberg's issue events (.forgejo/workflows)
     types: [issuez-sync]
