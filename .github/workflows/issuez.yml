@@ -1,0 +1,101 @@
+# Keeps the issues in this repository's git, GitHub's issues and
+# Codeberg's issues the same, with issuez-sync (a copy in
+# .github/actions/issuez-sync until it is published). git-native-issuez
+# is built from the branch of EuroZig/git-native-issuez#21 for the first
+# tests.
+name: issuez
+on:
+  issues:
+  issue_comment:
+  repository_dispatch:             # Codeberg's issue events (.forgejo/workflows)
+    types: [issuez-sync]
+  schedule:
+    - cron: "17 * * * *"           # hourly
+    - cron: "41 3 * * *"           # daily
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [incremental, full, issue]
+        default: incremental
+      issue:
+        description: "Mode issue: its URL, <mirror>#<n> or #n"
+      dry-run:
+        type: boolean
+        description: "Show what would change, change nothing"
+        default: true
+      confirm:
+        type: boolean
+        description: "Let through deletes mirrors.maxDeletes held"
+
+permissions:
+  contents: write                  # push refs/issues/* and the mirror states
+  issues: write                    # the GitHub mirror, with the job's token
+
+concurrency:
+  group: issuez-sync               # one run at a time: each pulls and pushes
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: The event's issue
+        if: >-
+          github.event_name == 'issues' ||
+          (github.event_name == 'issue_comment' && !github.event.issue.pull_request)
+        uses: ./.github/actions/issuez-sync
+        with:
+          version: HEAD
+          ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
+          mode: issue
+          issue: ${{ github.event.issue.html_url }}
+          tokens: |
+            codeberg: ${{ secrets.CODEBERG_TOKEN }}
+
+      - name: Codeberg's issue
+        if: github.event_name == 'repository_dispatch'
+        uses: ./.github/actions/issuez-sync
+        with:
+          version: HEAD
+          ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
+          mode: issue
+          issue: ${{ github.event.client_payload.issue }}
+          tokens: |
+            codeberg: ${{ secrets.CODEBERG_TOKEN }}
+
+      - name: Hourly, what changed
+        if: github.event.schedule == '17 * * * *'
+        uses: ./.github/actions/issuez-sync
+        with:
+          version: HEAD
+          ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
+          mode: incremental
+          tokens: |
+            codeberg: ${{ secrets.CODEBERG_TOKEN }}
+
+      - name: Daily, every issue
+        if: github.event.schedule == '41 3 * * *'
+        uses: ./.github/actions/issuez-sync
+        with:
+          version: HEAD
+          ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
+          mode: full
+          tokens: |
+            codeberg: ${{ secrets.CODEBERG_TOKEN }}
+
+      - name: By hand
+        if: github.event_name == 'workflow_dispatch'
+        uses: ./.github/actions/issuez-sync
+        with:
+          version: HEAD
+          ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
+          mode: ${{ inputs.mode }}
+          issue: ${{ inputs.issue }}
+          dry-run: ${{ inputs.dry-run }}
+          confirm: ${{ inputs.confirm }}
+          tokens: |
+            codeberg: ${{ secrets.CODEBERG_TOKEN }}

@@ -1,0 +1,20 @@
+# Codeberg's issue events start GitHub's issuez workflow for that issue
+# (repository_dispatch). Needs Actions enabled for the Codeberg repository
+# and the secret GITHUB_DISPATCH_TOKEN: a fine-grained GitHub token for
+# JanBeelte/issuez-test with Contents: read and write.
+on:
+  issues:
+  issue_comment:
+jobs:
+  dispatch:
+    if: github.event.issue.pull_request == null
+    runs-on: codeberg-tiny
+    steps:
+      - env:
+          TOKEN: ${{ secrets.GITHUB_DISPATCH_TOKEN }}
+          ISSUE: ${{ github.event.issue.html_url }}
+        run: |
+          curl -fsS -X POST https://api.github.com/repos/JanBeelte/issuez-test/dispatches \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -d "{\"event_type\":\"issuez-sync\",\"client_payload\":{\"issue\":\"$ISSUE\"}}"

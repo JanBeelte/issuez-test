@@ -1,0 +1,161 @@
+name: 'issuez-sync'
+description: 'Install git-native-issuez and keep the repository''s issues and the forges .gitissuez names the same (git issue sync)'
+author: 'EuroZig'
+branding:
+  icon: 'refresh-cw'
+  color: 'orange'
+
+inputs:
+  version:
+    description: 'git-native-issuez to run: "latest" (the latest release), a release ("0.6.0"), or "HEAD" (built from main, cached by commit).'
+    default: 'latest'
+  ref:
+    description: 'With version HEAD: the branch of EuroZig/git-native-issuez to build, e.g. a pull request''s.'
+    default: 'main'
+  tokens:
+    description: 'One "<mirror>: <token>" per line, by the mirror''s name in .gitissuez, e.g. "codeberg: ${{ secrets.CODEBERG_TOKEN }}".'
+    default: ''
+  token:
+    description: 'The token for mirrors on the forge the workflow runs on (GitHub, or the Forgejo instance) that "tokens" leaves out. Default: the job''s token.'
+    default: ${{ github.token }}
+  mode:
+    description: 'Required with command sync. "incremental": what changed on each forge since the last run (every issue once a day). "full": every issue on every forge. "issue": only the issues in "issue".'
+  issue:
+    description: 'Mode issue: one or more issues (space or line separated): a URL on a mirror''s forge, <mirror>#<n>, or one here (an ID prefix, #n). An issue_comment on a pull request mirrors nothing.'
+    default: ''
+  dry-run:
+    description: 'Show what would change, change nothing.'
+    default: 'false'
+  confirm:
+    description: 'Let through deletes held by mirrors.maxDeletes.'
+    default: 'false'
+  command:
+    description: '"sync" runs git issue sync; "none" only installs git-issue (on PATH).'
+    default: 'sync'
+  args:
+    description: 'More options for git issue sync, e.g. "--max-writes 100" or "--dry-run".'
+    default: ''
+  skip-actor:
+    description: 'A dedicated mirror account''s login: runs its own writes start end at once. Not needed with the job''s token, whose writes start none.'
+    default: ''
+  fail-on-retry:
+    description: 'Fail the step on exit 75 (rate limit, write budget, another run going), which the next run goes on from. Default: a warning.'
+    default: 'false'
+  working-directory:
+    description: 'The checked-out repository.'
+    default: '.'
+  git-user-name:
+    description: 'The git identity issues are written as, when the repository has none configured.'
+    default: 'github-actions[bot]'
+  git-user-email:
+    description: 'See git-user-name.'
+    default: '41898282+github-actions[bot]@users.noreply.github.com'
+
+outputs:
+  mode:
+    description: 'What the run did: incremental, full, issue, or none (nothing to mirror).'
+    value: ${{ steps.mirror.outputs.mode }}
+  version:
+    description: 'The installed git-issue version.'
+    value: ${{ steps.installed.outputs.version }}
+  exit-code:
+    description: 'git issue sync''s exit status: 0 done, 1 something failed, 2 the setup, 75 try again later.'
+    value: ${{ steps.mirror.outputs.exit-code }}
+  changed:
+    description: '"true" when the run changed something here or on a forge.'
+    value: ${{ steps.mirror.outputs.changed }}
+  result:
+    description: 'git issue sync --json''s result.'
+    value: ${{ steps.mirror.outputs.result }}
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Check the command
+      if: inputs.command != 'sync' && inputs.command != 'none'
+      shell: bash
+      env:
+        COMMAND: ${{ inputs.command }}
+      run: |
+        echo "::error::command must be sync or none, not $COMMAND"
+        exit 1
+
+    - name: Resolve the version
+      id: resolve
+      shell: bash
+      env:
+        INPUT_VERSION: ${{ inputs.version }}
+        INPUT_REF: ${{ inputs.ref }}
+      run: '"$GITHUB_ACTION_PATH/scripts/resolve.sh"'
+
+    - name: Restore the HEAD build
+      id: cache
+      if: steps.resolve.outputs.kind == 'head'
+      uses: actions/cache@v6
+      with:
+        path: ${{ steps.resolve.outputs.dir }}
+        key: ${{ steps.resolve.outputs.cache-key }}
+
+    - name: Fetch main
+      id: source
+      if: steps.resolve.outputs.kind == 'head' && steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      env:
+        SHA: ${{ steps.resolve.outputs.sha }}
+      run: '"$GITHUB_ACTION_PATH/scripts/fetch-source.sh"'
+
+    - name: Set up Zig
+      if: steps.resolve.outputs.kind == 'head' && steps.cache.outputs.cache-hit != 'true'
+      uses: EuroZig/setup-zig@v3
+      with:
+        version: ${{ steps.source.outputs.zig-version }}
+        use-cache: false
+
+    - name: Build git-issue
+      if: steps.resolve.outputs.kind == 'head' && steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      env:
+        SRC: ${{ steps.source.outputs.dir }}
+        DIR: ${{ steps.resolve.outputs.dir }}
+      run: '"$GITHUB_ACTION_PATH/scripts/build.sh"'
+
+    - name: Download git-issue
+      if: steps.resolve.outputs.kind == 'release'
+      shell: bash
+      env:
+        VERSION: ${{ steps.resolve.outputs.version }}
+        ARCHIVE: ${{ steps.resolve.outputs.archive }}
+        DIR: ${{ steps.resolve.outputs.dir }}
+      run: '"$GITHUB_ACTION_PATH/scripts/install.sh"'
+
+    - name: Put git-issue on PATH
+      id: installed
+      shell: bash
+      env:
+        DIR: ${{ steps.resolve.outputs.dir }}
+      run: |
+        echo "$DIR/bin" >> "$GITHUB_PATH"
+        version=$("$DIR/bin/git-issue" version)
+        version=${version#git-issue version }
+        echo "version=$version" >> "$GITHUB_OUTPUT"
+        echo "Installed git-issue $version"
+
+    - name: Mirror
+      id: mirror
+      if: inputs.command == 'sync'
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        INPUT_TOKENS: ${{ inputs.tokens }}
+        INPUT_TOKEN: ${{ inputs.token }}
+        INPUT_ARGS: ${{ inputs.args }}
+        INPUT_MODE: ${{ inputs.mode }}
+        INPUT_ISSUE: ${{ inputs.issue }}
+        INPUT_DRY_RUN: ${{ inputs.dry-run }}
+        INPUT_CONFIRM: ${{ inputs.confirm }}
+        INPUT_SKIP_ACTOR: ${{ inputs.skip-actor }}
+        INPUT_FAIL_ON_RETRY: ${{ inputs.fail-on-retry }}
+        INPUT_GIT_USER_NAME: ${{ inputs.git-user-name }}
+        INPUT_GIT_USER_EMAIL: ${{ inputs.git-user-email }}
+      run: '"$GITHUB_ACTION_PATH/scripts/mirror.sh"'
+

@@ -1,0 +1,6 @@
+[mirrors]
+	primary = codeberg
+[mirror "github"]
+	url = github:JanBeelte/issuez-test
+[mirror "codeberg"]
+	url = forgejo:JanBeelte/issuez-test
