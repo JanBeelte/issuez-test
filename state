@@ -1,7 +1,8 @@
 issuez-mirror 1
 url github:JanBeelte/issuez-test
 host github.com
-account JanBeelte 114063253
+account github-actions[bot] 41898282
+trusted JanBeelte 114063253
 cursor 1795981664
 lastrun 1796055547
 issue a8669532-481a-4ad6-a70a-31b6ce8d23a3 1 0
@@ -394,6 +395,16 @@ issue 0cac4222-35e3-40e1-8768-1f2f2c8963d9 39 0
  footer efc0b1fbaebb3994aee3410098c8272f
  rtotal 0
  seen 1795975369 0
+issue 594bb65e-c75a-4ff0-b122-1521df5943ee 41 0
+ title acf05be5d382c24b58a1ac453963f366
+ body 606c11e13adadf2144eb13b36e2e83fd
+ state open
+ labels enhancement priority:high status:ready
+ assignees JanBeelte
+ footer e3b0c44298fc1c149afbf4c8996fb924
+ rtotal 0
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1796166103 0
 ms 04bd0895-400e-495e-bae7-c59d2b865baf 7 v0.9%20Preview af04b8781583a853730e9d6b3fdd6e66 2026-10-05 closed
 ms 1699d908-1ed2-48e8-a17f-11d87e8223f1 5 Desktop%20port 73b56d4a7a5eab8855dc2dc3eea823b8 2027-01-03 closed
 ms 25437658-eead-4e07-a649-685d97bba624 2 v1.1%20Sharing 6e2d1e3b9c72d06a30da67f118738732 2026-11-09 open
@@ -441,3 +452,4 @@ rel 36 1795975362 0 - -
 rel 37 1795975365 0 - -
 rel 38 1795975367 0 - -
 rel 39 1795975369 0 - -
+rel 41 1796166103 0 - -
