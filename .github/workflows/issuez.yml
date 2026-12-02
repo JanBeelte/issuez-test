@@ -9,7 +9,7 @@ on:
     types: [opened, edited, deleted, transferred, closed, reopened, labeled, unlabeled,
             assigned, unassigned, milestoned, demilestoned, locked, unlocked]
   issue_comment:
-  repository_dispatch:             # Codeberg's issue events (.forgejo/workflows)
+  repository_dispatch:             # Codeberg's and westack's issue events (.forgejo/workflows)
     types: [issuez-sync]
   schedule:
     - cron: "17 * * * *"           # hourly
@@ -66,7 +66,7 @@ jobs:
             codeberg: ${{ secrets.CODEBERG_TOKEN }}
             westack: ${{ secrets.WESTACK_TOKEN }}
 
-      - name: Codeberg's issue
+      - name: Another forge's issue (Codeberg, westack)
         if: github.event_name == 'repository_dispatch'
         uses: ./.github/actions/issuez-sync
         with:

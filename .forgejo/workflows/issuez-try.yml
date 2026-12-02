@@ -1,0 +1,23 @@
+# By hand on the private Forgejo: issuez-sync on a Forgejo runner, as a
+# dry run against westack only. It reads the hub from GitHub's git (where
+# the mirrors push it) and the forge with the job's token; it writes
+# nothing anywhere.
+on:
+  workflow_dispatch:
+jobs:
+  try:
+    if: github.server_url == 'https://git.westack-it.eu'
+    runs-on: docker
+    steps:
+      - uses: https://data.forgejo.org/actions/checkout@v4
+      - name: The hub is GitHub's git; jq for the summary
+        run: |
+          git remote set-url origin https://github.com/JanBeelte/issuez-test.git
+          command -v jq >/dev/null || (apt-get update -qq && apt-get install -y -qq jq)
+      - uses: ./.github/actions/issuez-sync
+        with:
+          version: HEAD
+          ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
+          mode: full
+          dry-run: true
+          args: --mirror westack
