@@ -45,6 +45,13 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # westack is private: its issues may go to the public GitHub and
+      # Codeberg (the test wants that). A clone's setting, so a pull
+      # request can't change it.
+      - run: |
+          git config issue.mirror.github.allowPublic true
+          git config issue.mirror.codeberg.allowPublic true
+
       - name: The event's issue
         if: >-
           github.event_name == 'issues' ||
