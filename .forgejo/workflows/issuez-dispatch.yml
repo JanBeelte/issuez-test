@@ -2,7 +2,7 @@
 # start GitHub's issuez workflow for that issue (repository_dispatch):
 # GitHub's run mirrors it to the other forges, so only one CI writes.
 # Each instance needs Actions enabled for the repository and the secret
-# GITHUB_DISPATCH_TOKEN: a fine-grained GitHub token for
+# ISSUEZ_DISPATCH_TOKEN: a fine-grained GitHub token for
 # JanBeelte/issuez-test with Contents: read and write.
 on:
   issues:
@@ -13,7 +13,7 @@ jobs:
     runs-on: codeberg-tiny
     steps:
       - env:
-          TOKEN: ${{ secrets.GITHUB_DISPATCH_TOKEN }}
+          TOKEN: ${{ secrets.ISSUEZ_DISPATCH_TOKEN }}
           ISSUE: ${{ github.event.issue.html_url }}
         run: |
           curl -fsS -X POST https://api.github.com/repos/JanBeelte/issuez-test/dispatches \
@@ -28,7 +28,7 @@ jobs:
     runs-on: docker
     steps:
       - env:
-          TOKEN: ${{ secrets.GITHUB_DISPATCH_TOKEN }}
+          TOKEN: ${{ secrets.ISSUEZ_DISPATCH_TOKEN }}
           ISSUE: ${{ github.event.issue.html_url }}
         run: |
           curl -fsS -X POST https://api.github.com/repos/JanBeelte/issuez-test/dispatches \
