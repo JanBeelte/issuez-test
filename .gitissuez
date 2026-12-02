@@ -4,3 +4,5 @@
 	url = github:JanBeelte/issuez-test
 [mirror "codeberg"]
 	url = forgejo:JanBeelte/issuez-test
+[mirror "westack"]
+	url = forgejo:git.westack-it.eu/janbeelte/issuez-test
