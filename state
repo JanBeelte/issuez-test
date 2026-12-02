@@ -3,7 +3,7 @@ url forgejo:janbeelte/issuez-test
 host git.westack-it.eu
 account janbeelte 4
 cursor 1796206015
-lastrun 1796206151
+lastrun 1796206181
 listed 1796205826
 full 1796205826
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 876
@@ -294,6 +294,8 @@ issue 145d54c5-134f-4f30-a9c0-1570962d7c70 35 910
  labels maintenance status:backlog
  assignees
  header 151afaa960cd55c39125dcf8732644f7
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1796206011 0
 issue b9a623e9-168b-4ab3-80bd-672dc0154adb 36 911
  title 1d34e676265e6d433fe0924b695e2882
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -382,7 +384,7 @@ rel 31 1796195579 - - 32,33
 rel 32 1796195579 - 33 -
 rel 33 1796195579 - - -
 rel 34 1796195512 - - -
-rel 35 1796195513 - - -
+rel 35 1796206011 - - -
 rel 36 1796195513 - - -
 rel 37 1796195514 - - -
 rel 38 1796195514 - - -
