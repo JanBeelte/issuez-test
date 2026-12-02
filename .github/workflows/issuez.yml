@@ -1,8 +1,6 @@
-# Keeps the issues in this repository's git, GitHub's issues and
-# Codeberg's issues the same, with issuez-sync (a copy in
-# .github/actions/issuez-sync until it is published). git-native-issuez
-# is built from the branch of EuroZig/git-native-issuez#21 for the first
-# tests.
+# Keeps the issues in this repository's git, GitHub's, Codeberg's and
+# westack's the same, with issuez-sync. git-native-issuez is built from
+# the branch of EuroZig/git-native-issuez#21 for the first tests.
 name: issuez
 on:
   issues:                          # what the mirror carries, not pins or types
@@ -56,7 +54,7 @@ jobs:
         if: >-
           github.event_name == 'issues' ||
           (github.event_name == 'issue_comment' && !github.event.issue.pull_request)
-        uses: ./.github/actions/issuez-sync
+        uses: EuroZig/issuez-sync@v1
         with:
           version: HEAD
           ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
@@ -68,7 +66,7 @@ jobs:
 
       - name: Another forge's issue (Codeberg, westack)
         if: github.event_name == 'repository_dispatch'
-        uses: ./.github/actions/issuez-sync
+        uses: EuroZig/issuez-sync@v1
         with:
           version: HEAD
           ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
@@ -80,7 +78,7 @@ jobs:
 
       - name: Hourly, what changed
         if: github.event.schedule == '17 * * * *'
-        uses: ./.github/actions/issuez-sync
+        uses: EuroZig/issuez-sync@v1
         with:
           version: HEAD
           ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
@@ -91,7 +89,7 @@ jobs:
 
       - name: Daily, every issue
         if: github.event.schedule == '41 3 * * *'
-        uses: ./.github/actions/issuez-sync
+        uses: EuroZig/issuez-sync@v1
         with:
           version: HEAD
           ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
@@ -102,7 +100,7 @@ jobs:
 
       - name: By hand
         if: github.event_name == 'workflow_dispatch'
-        uses: ./.github/actions/issuez-sync
+        uses: EuroZig/issuez-sync@v1
         with:
           version: HEAD
           ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21

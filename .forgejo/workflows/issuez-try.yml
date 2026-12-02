@@ -14,7 +14,7 @@ jobs:
         run: |
           git remote set-url origin https://github.com/JanBeelte/issuez-test.git
           command -v jq >/dev/null || (apt-get update -qq && apt-get install -y -qq jq)
-      - uses: ./.github/actions/issuez-sync
+      - uses: https://codeberg.org/EuroZig/issuez-sync@v1
         with:
           version: HEAD
           ref: v0.7.0-forge-sync       # EuroZig/git-native-issuez#21
