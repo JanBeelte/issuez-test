@@ -3,7 +3,7 @@ url forgejo:janbeelte/issuez-test
 host git.westack-it.eu
 account janbeelte 4
 cursor 1796206958
-lastrun 1796207263
+lastrun 1796207295
 listed 1796206776
 full 1796206776
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 876
@@ -25,7 +25,7 @@ issue e03b2cbf-9ac9-4c84-833b-22dab7f90e99 2 877
  milestone v0.9%20Preview
  header f879973a38072bc9d5df20d993f2c177
  hubreact e3b0c44298fc1c149afbf4c8996fb924
- seen 1796205983 1
+ seen 1796206932 1
  comment 391a4fac00beafc7df5248ff5a012714e3ff133a 8790 8eae7cc1780080ad92bfaae125557e59 ed244fca2d5e54a22bc2721db724a0a7
 issue f63d2fd1-05f5-40c1-bab7-e923534e1027 3 878
  title 586a55597d96df16ef47ff1f4fa93d6b
@@ -414,7 +414,7 @@ ms 5bcd8a7f-d500-444b-ba61-3de04e59b712 51 someday e3b0c44298fc1c149afbf4c8996fb
 ms a34817ad-3c16-480b-93bf-7e12c86737e0 50 Docs%20revamp 3071e0ee9ff57ac4cbeace020f323f9e - open
 ms ff83a4f6-744e-4672-ab51-bd32e88716a6 49 v2.0%20Plugins c53202601607e78face6d36a81372c9e 2027-03-04 open
 rel 1 1796206931 - - -
-rel 2 1796205983 - - -
+rel 2 1796206932 - - -
 rel 3 1796206933 - - -
 rel 4 1796205984 - - -
 rel 5 1796205985 - - -
