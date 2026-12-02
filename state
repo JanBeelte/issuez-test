@@ -3,7 +3,7 @@ url forgejo:JanBeelte/issuez-test
 host codeberg.org
 account JanBeelte 587696
 cursor 1796206929
-lastrun 1796207468
+lastrun 1796207503
 listed 1796206776
 full 1796206776
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 8395078
@@ -255,7 +255,7 @@ issue 9686afed-af57-404c-b7ac-9a09e9365a29 25 8395246
  milestone v1.1%20Sharing
  header b8e0a472b274871c18c40fe59c679ac3
  hubreact e3b0c44298fc1c149afbf4c8996fb924
- seen 1796205966 0
+ seen 1796206918 0
 issue a725fed8-1f86-4744-adfd-433a424585b2 26 8395249
  title fee83c8e6886b6cb5e58653eafb7ed00
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -437,7 +437,7 @@ rel 21 1796205962 - - -
 rel 22 1796205963 - 23 -
 rel 23 1796206916 - - -
 rel 24 1796205965 - - -
-rel 25 1796205966 - - -
+rel 25 1796206918 - - -
 rel 26 1796205967 - - -
 rel 27 1796205968 - - -
 rel 28 1796205969 - - -
