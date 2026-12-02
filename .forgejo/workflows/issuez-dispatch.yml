@@ -1,27 +1,23 @@
-# Issue events on Codeberg and on the private Forgejo (git.westack-it.eu)
-# start GitHub's issuez workflow for that issue (repository_dispatch):
-# GitHub's run mirrors it to the other forges, so only one CI writes.
-# Each instance needs Actions enabled for the repository and the secret
-# ISSUEZ_DISPATCH_TOKEN: a fine-grained GitHub token for
-# JanBeelte/issuez-test with Contents: read and write.
+# Issue events on the private Forgejo (git.westack-it.eu) start GitHub's
+# issuez workflow for that issue (repository_dispatch): GitHub's run
+# mirrors it to the other forges, so only one CI writes. Needs Actions
+# enabled for the repository and the secret ISSUEZ_DISPATCH_TOKEN: a
+# fine-grained GitHub token for JanBeelte/issuez-test with Contents: read
+# and write.
+#
+# One job per instance only: a runner evaluates a job's `if`, so a job
+# whose runs-on label an instance lacks (Codeberg's codeberg-tiny on
+# westack) waits there forever. For Codeberg, add a job with
+# `runs-on: codeberg-tiny` in a copy of this file there.
+#
+# The mirror's own writes start this too (WESTACK_TOKEN is a person's
+# token); with a dedicated mirror account, skip them with
+# `github.actor != '<that account>'` in the `if`.
 on:
   issues:
   issue_comment:
 jobs:
-  codeberg:
-    if: github.server_url == 'https://codeberg.org' && github.event.issue.pull_request == null
-    runs-on: codeberg-tiny
-    steps:
-      - env:
-          TOKEN: ${{ secrets.ISSUEZ_DISPATCH_TOKEN }}
-          ISSUE: ${{ github.event.issue.html_url }}
-        run: |
-          curl -fsS -X POST https://api.github.com/repos/JanBeelte/issuez-test/dispatches \
-            -H "Authorization: Bearer $TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            -d "{\"event_type\":\"issuez-sync\",\"client_payload\":{\"issue\":\"$ISSUE\"}}"
-          echo "Sent GitHub $ISSUE"
-  westack:
+  dispatch:
     if: >-
       github.server_url == 'https://git.westack-it.eu' &&
       github.event.issue.pull_request == null
