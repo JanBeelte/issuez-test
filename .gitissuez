@@ -1,5 +1,5 @@
 [mirrors]
-	primary = codeberg
+	primary = github
 [mirror "github"]
 	url = github:JanBeelte/issuez-test
 [mirror "codeberg"]
