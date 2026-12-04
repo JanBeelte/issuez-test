@@ -106,3 +106,33 @@ jobs:
           tokens: |
             codeberg: ${{ secrets.CODEBERG_TOKEN }}
             westack: ${{ secrets.WESTACK_TOKEN }}
+
+      # The issues in git on Codeberg and westack too, not only here: a
+      # clone that syncs with either sees what the mirrors brought in.
+      # `git issue sync` merges what was pushed there (nothing is
+      # overwritten), pushes the result, and GitHub's git gets what came
+      # back. The forge tokens need write access to the repository.
+      - name: The issues in Codeberg's and westack's git
+        if: >-
+          !cancelled() &&
+          !(github.event_name == 'workflow_dispatch' && inputs.dry-run)
+        env:
+          CODEBERG_TOKEN: ${{ secrets.CODEBERG_TOKEN }}
+          WESTACK_TOKEN: ${{ secrets.WESTACK_TOKEN }}
+        run: |
+          failed=0
+          sync() { # name host url token
+            local auth
+            auth=$(printf 'issuez:%s' "$4" | base64 -w0)
+            echo "::add-mask::$auth"
+            git -c "http.https://$2/.extraheader=Authorization: Basic $auth" \
+              issue sync --no-mirror --no-send "$3" || {
+              echo "::warning::git issue sync with $1's git failed; the next run tries again"
+              failed=1
+            }
+          }
+          sync codeberg codeberg.org https://codeberg.org/JanBeelte/issuez-test.git "$CODEBERG_TOKEN"
+          sync westack git.westack-it.eu https://git.westack-it.eu/janbeelte/issuez-test.git "$WESTACK_TOKEN"
+          # What came in from there, to GitHub's git.
+          git issue sync --no-mirror --no-send origin || failed=1
+          exit $failed
