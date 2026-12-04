@@ -2,7 +2,7 @@ issuez-mirror 1
 url forgejo:janbeelte/issuez-test
 host git.westack-it.eu
 account janbeelte 4
-cursor 1796207415
+cursor 1796381089
 lastrun 1796359509
 listed 1796359509
 full 1796359509
@@ -406,6 +406,14 @@ issue 594bb65e-c75a-4ff0-b122-1521df5943ee 40 915
  hubreact e3b0c44298fc1c149afbf4c8996fb924
  seen 1796207415 1
  comment 97c117677bb05b5b038e759c9046ee79101521c4 9061 4c8fb7c87021afd41ca4bcbbebb2d435 e3b0c44298fc1c149afbf4c8996fb924
+issue ce8b9b57-fc7d-4b8c-aa94-1cbd23199161 41 954
+ title c501830c30674e48db20a4ee8a451af6
+ body c2a211d9a896064d8aab438450ed613c
+ state open
+ labels
+ assignees
+ header a13a298e4cecaa5af3e9527351f0f08b
+ seen 1796381089 0
 ms 04bd0895-400e-495e-bae7-c59d2b865baf 45 v0.9%20Preview af04b8781583a853730e9d6b3fdd6e66 2026-10-05 closed
 ms 1699d908-1ed2-48e8-a17f-11d87e8223f1 52 Desktop%20port 73b56d4a7a5eab8855dc2dc3eea823b8 2027-01-03 closed
 ms 25437658-eead-4e07-a649-685d97bba624 47 v1.1%20Sharing 6e2d1e3b9c72d06a30da67f118738732 2026-11-09 open
