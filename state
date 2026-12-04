@@ -3,9 +3,9 @@ url forgejo:janbeelte/issuez-test
 host git.westack-it.eu
 account janbeelte 4
 cursor 1796207415
-lastrun 1796326589
-listed 1796326589
-full 1796266969
+lastrun 1796359509
+listed 1796359509
+full 1796359509
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 876
  title dbc183cdecfceb3ddbfae639faf9b009
  body e3b0c44298fc1c149afbf4c8996fb924
