@@ -2,7 +2,10 @@
 	primary = github
 [mirror "github"]
 	url = github:JanBeelte/issuez-test
+	alias = gh
 [mirror "codeberg"]
 	url = forgejo:JanBeelte/issuez-test
+	alias = cb
 [mirror "westack"]
 	url = forgejo:git.westack-it.eu/janbeelte/issuez-test
+	alias = ws
