@@ -2,9 +2,9 @@ issuez-mirror 1
 url forgejo:JanBeelte/issuez-test
 host codeberg.org
 account JanBeelte 587696
-cursor 1798578411
-lastrun 1798544054
-listed 1798544054
+cursor 1798578461
+lastrun 1798578443
+listed 1798578443
 full 1798544054
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 8395078
  title dbc183cdecfceb3ddbfae639faf9b009
@@ -422,7 +422,8 @@ issue 036dea01-9fee-4ac5-bb29-5c4a77cde670 47 8824537
  labels
  assignees
  header 816f475e48a9430cc479ce79af93d48d
- seen 1798578403 0
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1798578419 0
 issue ab575448-da77-48f5-bed8-e08f9cc10847 48 8824540
  title 858053e41eec5b8a75d7db4582e9da8c
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -430,7 +431,8 @@ issue ab575448-da77-48f5-bed8-e08f9cc10847 48 8824540
  labels
  assignees
  header baf5594aaf71cd2c08ca3db8b3c21c82
- seen 1798578403 0
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1798578418 0
 issue bad2844b-4db2-4997-a49c-ea759ad1d687 49 8824543
  title 3e8a085259d3f8f2a1190e3341430590
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -438,7 +440,8 @@ issue bad2844b-4db2-4997-a49c-ea759ad1d687 49 8824543
  labels
  assignees
  header e4fa57e57595dc8b416583875fdda4db
- seen 1798578403 0
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1798578418 0
 issue bcb73e88-f82e-4192-a59a-1cba1eaedb4b 50 8824546
  title 72248e93019c9885b90f2c377b79e604
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -446,7 +449,8 @@ issue bcb73e88-f82e-4192-a59a-1cba1eaedb4b 50 8824546
  labels
  assignees
  header f6117eb563eb9ff0a9011d59a29624c9
- seen 1798578404 0
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1798578419 0
 issue dbd085d8-4c77-41af-b6dd-9fa7f9091440 51 8824549
  title 9877fcbfb920f86d995cc527c812b612
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -454,7 +458,32 @@ issue dbd085d8-4c77-41af-b6dd-9fa7f9091440 51 8824549
  labels
  assignees
  header 4313aefd86e690c63bcffe859b84df1b
- seen 1798578404 0
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1798578419 0
+issue e710ad10-3f4a-4209-b933-feb61fae07cd 52 8824555
+ title 2e4eb7fa4f17eccf049b1a1f251458da
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels
+ assignees
+ header d3a7fe49032510c239c9ffd927a24d93
+ seen 1798578454 0
+issue b7027fe8-58ca-40b6-876b-85d172b35bc6 53 8824558
+ title a32a5c7c5527af9c6daf62744829b62d
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels
+ assignees
+ header 8496d2f2570b730743fb98859a2f1e48
+ seen 1798578454 0
+issue eb402aee-9f03-45d6-a2d9-f1fa8f2a0a4a 54 8824561
+ title 2614b102a11f2d5758b90587c22d1ed1
+ body e3b0c44298fc1c149afbf4c8996fb924
+ state open
+ labels
+ assignees
+ header d9af26ccb515aa66f29ccbe5a08e557b
+ seen 1798578454 0
 ms 04bd0895-400e-495e-bae7-c59d2b865baf 160330 v0.9%20Preview af04b8781583a853730e9d6b3fdd6e66 2026-10-05 closed
 ms 1699d908-1ed2-48e8-a17f-11d87e8223f1 160345 Desktop%20port 73b56d4a7a5eab8855dc2dc3eea823b8 2027-01-03 closed
 ms 25437658-eead-4e07-a649-685d97bba624 160336 v1.1%20Sharing 6e2d1e3b9c72d06a30da67f118738732 2026-11-09 open
@@ -504,6 +533,10 @@ rel 38 1796206927 - - -
 rel 39 1796206928 - - -
 rel 41 1796207645 - - -
 rel 42 1796381092 - - -
-rel 49 0 - 48 -
-rel 50 0 - - 47
-rel 51 0 - - 50
+rel 47 1798578419 - - -
+rel 48 1798578418 - - -
+rel 49 1798578418 - 48 -
+rel 50 1798578419 - - 47
+rel 51 1798578419 - - 50
+rel 52 0 - - 53
+rel 53 0 - - 54
