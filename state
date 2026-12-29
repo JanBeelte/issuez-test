@@ -2,9 +2,9 @@ issuez-mirror 1
 url forgejo:janbeelte/issuez-test
 host git.westack-it.eu
 account janbeelte 4
-cursor 1798578657
-lastrun 1798578615
-listed 1798578615
+cursor 1798578677
+lastrun 1798578666
+listed 1798578666
 full 1798544054
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 876
  title dbc183cdecfceb3ddbfae639faf9b009
@@ -428,11 +428,11 @@ issue ab575448-da77-48f5-bed8-e08f9cc10847 48 1109
  title 858053e41eec5b8a75d7db4582e9da8c
  body e3b0c44298fc1c149afbf4c8996fb924
  state open
- labels live-new
+ labels live-two
  assignees
  header 9eb105e2eebe377a0bd1a91754573a3b
  hubreact e3b0c44298fc1c149afbf4c8996fb924
- seen 1798578539 0
+ seen 1798578657 0
 issue bad2844b-4db2-4997-a49c-ea759ad1d687 49 1110
  title 3e8a085259d3f8f2a1190e3341430590
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -537,7 +537,7 @@ rel 39 1796206957 - - -
 rel 40 1796207415 - - -
 rel 41 1796381089 - - -
 rel 47 1798578530 - - -
-rel 48 1798578539 - - -
+rel 48 1798578657 - - -
 rel 49 1798578541 - - -
 rel 50 1798578531 - - 47
 rel 51 1798578531 - - 50
