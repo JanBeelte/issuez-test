@@ -9,3 +9,9 @@
 [mirror "westack"]
 	url = forgejo:git.westack-it.eu/janbeelte/issuez-test
 	alias = ws
+
+[view "release"]
+	view = board
+	filter = release
+	sort = priority
+	then = start
