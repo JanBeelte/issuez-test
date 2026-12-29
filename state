@@ -2,9 +2,9 @@ issuez-mirror 1
 url forgejo:janbeelte/issuez-test
 host git.westack-it.eu
 account janbeelte 4
-cursor 1798578457
-lastrun 1798578443
-listed 1798578443
+cursor 1798578544
+lastrun 1798578511
+listed 1798578511
 full 1798544054
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 876
  title dbc183cdecfceb3ddbfae639faf9b009
@@ -418,7 +418,7 @@ issue ce8b9b57-fc7d-4b8c-aa94-1cbd23199161 41 954
 issue 036dea01-9fee-4ac5-bb29-5c4a77cde670 47 1108
  title b0859f7188559100f25514ca58190539
  body e3b0c44298fc1c149afbf4c8996fb924
- state open
+ state closed
  labels
  assignees
  header 41f5118c6033e944568eb81404471e54
@@ -436,7 +436,7 @@ issue ab575448-da77-48f5-bed8-e08f9cc10847 48 1109
 issue bad2844b-4db2-4997-a49c-ea759ad1d687 49 1110
  title 3e8a085259d3f8f2a1190e3341430590
  body e3b0c44298fc1c149afbf4c8996fb924
- state open
+ state closed
  labels
  assignees
  header 66ed0cb21abdef9086a936de6b116021
@@ -445,7 +445,7 @@ issue bad2844b-4db2-4997-a49c-ea759ad1d687 49 1110
 issue bcb73e88-f82e-4192-a59a-1cba1eaedb4b 50 1111
  title 72248e93019c9885b90f2c377b79e604
  body e3b0c44298fc1c149afbf4c8996fb924
- state open
+ state closed
  labels
  assignees
  header 55d4646c7cfde961d22580b700452bb4
@@ -454,7 +454,7 @@ issue bcb73e88-f82e-4192-a59a-1cba1eaedb4b 50 1111
 issue dbd085d8-4c77-41af-b6dd-9fa7f9091440 51 1112
  title 9877fcbfb920f86d995cc527c812b612
  body e3b0c44298fc1c149afbf4c8996fb924
- state open
+ state closed
  labels
  assignees
  header 83f696e63589e8007900cfcfb4b86352
@@ -463,27 +463,30 @@ issue dbd085d8-4c77-41af-b6dd-9fa7f9091440 51 1112
 issue e710ad10-3f4a-4209-b933-feb61fae07cd 52 1113
  title 2e4eb7fa4f17eccf049b1a1f251458da
  body e3b0c44298fc1c149afbf4c8996fb924
- state open
+ state closed
  labels
  assignees
  header 88367df6337f4395848d1c91ac159fe4
- seen 1798578455 0
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1798578472 0
 issue b7027fe8-58ca-40b6-876b-85d172b35bc6 53 1114
  title a32a5c7c5527af9c6daf62744829b62d
  body e3b0c44298fc1c149afbf4c8996fb924
- state open
+ state closed
  labels
  assignees
  header 89c8d46146e545222dab13885a11a570
- seen 1798578456 0
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1798578472 0
 issue eb402aee-9f03-45d6-a2d9-f1fa8f2a0a4a 54 1115
  title 2614b102a11f2d5758b90587c22d1ed1
  body e3b0c44298fc1c149afbf4c8996fb924
- state open
+ state closed
  labels
  assignees
  header 99d12c8cd16c226e2b5c19d043b28ead
- seen 1798578457 0
+ hubreact e3b0c44298fc1c149afbf4c8996fb924
+ seen 1798578472 0
 ms 04bd0895-400e-495e-bae7-c59d2b865baf 45 v0.9%20Preview af04b8781583a853730e9d6b3fdd6e66 2026-10-05 closed
 ms 1699d908-1ed2-48e8-a17f-11d87e8223f1 52 Desktop%20port 73b56d4a7a5eab8855dc2dc3eea823b8 2027-01-03 closed
 ms 25437658-eead-4e07-a649-685d97bba624 47 v1.1%20Sharing 6e2d1e3b9c72d06a30da67f118738732 2026-11-09 open
@@ -535,8 +538,9 @@ rel 40 1796207415 - - -
 rel 41 1796381089 - - -
 rel 47 1798578419 - - -
 rel 48 1798578419 - - -
-rel 49 1798578419 - 48 -
+rel 49 1798578419 - - -
 rel 50 1798578419 - - 47
 rel 51 1798578419 - - 50
-rel 52 0 - - 53
-rel 53 0 - - 54
+rel 52 1798578472 - - 53
+rel 53 1798578472 - - 54
+rel 54 1798578472 - - -
