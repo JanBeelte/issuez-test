@@ -2,9 +2,9 @@ issuez-mirror 1
 url forgejo:JanBeelte/issuez-test
 host codeberg.org
 account JanBeelte 587696
-cursor 1798578656
-lastrun 1798578615
-listed 1798578615
+cursor 1798578675
+lastrun 1798578666
+listed 1798578666
 full 1798544054
 issue 5ffb2ef9-8351-4544-8876-687b8559086b 1 8395078
  title dbc183cdecfceb3ddbfae639faf9b009
@@ -428,11 +428,11 @@ issue ab575448-da77-48f5-bed8-e08f9cc10847 48 8824540
  title 858053e41eec5b8a75d7db4582e9da8c
  body e3b0c44298fc1c149afbf4c8996fb924
  state open
- labels live,comma live-new
+ labels live,comma live-two
  assignees
  header baf5594aaf71cd2c08ca3db8b3c21c82
  hubreact e3b0c44298fc1c149afbf4c8996fb924
- seen 1798578612 0
+ seen 1798578656 0
 issue bad2844b-4db2-4997-a49c-ea759ad1d687 49 8824543
  title 3e8a085259d3f8f2a1190e3341430590
  body e3b0c44298fc1c149afbf4c8996fb924
@@ -537,7 +537,7 @@ rel 39 1796206928 - - -
 rel 41 1796207645 - - -
 rel 42 1796381092 - - -
 rel 47 1798578527 - - -
-rel 48 1798578612 - - -
+rel 48 1798578656 - - -
 rel 49 1798578540 - - -
 rel 50 1798578528 - - 47
 rel 51 1798578528 - - 50
