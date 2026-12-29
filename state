@@ -2,7 +2,7 @@ issuez-mirror 1
 url forgejo:JanBeelte/issuez-test
 host codeberg.org
 account JanBeelte 587696
-cursor 1798578813
+cursor 1798579176
 lastrun 1798578852
 listed 1798578688
 full 1798544054
@@ -427,7 +427,7 @@ issue 036dea01-9fee-4ac5-bb29-5c4a77cde670 47 8824537
 issue ab575448-da77-48f5-bed8-e08f9cc10847 48 8824540
  title 858053e41eec5b8a75d7db4582e9da8c
  body e3b0c44298fc1c149afbf4c8996fb924
- state open
+ state closed
  labels live-two
  assignees
  header baf5594aaf71cd2c08ca3db8b3c21c82
@@ -490,7 +490,7 @@ issue eb402aee-9f03-45d6-a2d9-f1fa8f2a0a4a 54 8824561
 issue 1602c440-98f1-404d-9c2b-d2260f5693c6 55 8824636
  title 1f087a37b4de1798b643463bb2dca818
  body e3b0c44298fc1c149afbf4c8996fb924
- state open
+ state closed
  labels
  assignees JanBeelte
  header 3ebda7d89700e60476ec0aece29deb16
@@ -501,9 +501,9 @@ ms 1699d908-1ed2-48e8-a17f-11d87e8223f1 160345 Desktop%20port 73b56d4a7a5eab8855
 ms 25437658-eead-4e07-a649-685d97bba624 160336 v1.1%20Sharing 6e2d1e3b9c72d06a30da67f118738732 2026-11-09 open
 ms 36518d12-4d51-488d-bb36-b07aa0087c08 160333 v1.0%20Launch dd6d3b9be3f7dcb63210cf6e9a1c4257 2026-11-20 open
 ms 4f848849-5d21-4a79-be2a-b9dbfe66d4da 160339 Beta%20feedback 7a0e46bd7bd0ea58c62f0f0343a964ca 2026-11-01 open
-ms 525b7797-1bc1-47b6-ae8a-80ee1f413ee7 170635 0.10%20live%20good e3b0c44298fc1c149afbf4c8996fb924 - open
+ms 525b7797-1bc1-47b6-ae8a-80ee1f413ee7 170635 0.10%20live%20good e3b0c44298fc1c149afbf4c8996fb924 - closed
 ms 5bcd8a7f-d500-444b-ba61-3de04e59b712 160348 someday e3b0c44298fc1c149afbf4c8996fb924 - open
-ms 7a208d31-6449-438a-b749-9867db7d36c9 170638 0.10%20live%20long%20xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx e3b0c44298fc1c149afbf4c8996fb924 - open
+ms 7a208d31-6449-438a-b749-9867db7d36c9 170638 0.10%20live%20long%20xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx e3b0c44298fc1c149afbf4c8996fb924 - closed
 ms a34817ad-3c16-480b-93bf-7e12c86737e0 160342 Docs%20revamp 3071e0ee9ff57ac4cbeace020f323f9e - open
 ms ff83a4f6-744e-4672-ab51-bd32e88716a6 160441 v2.0%20Plugins c53202601607e78face6d36a81372c9e 2027-03-04 open
 rel 1 1796206900 - - -
