@@ -4,7 +4,7 @@ host github.com
 account JanBeelte 114063253
 trusted JanBeelte 114063253
 trusted github-actions[bot] 41898282
-cursor 1798579174
+cursor 1798580566
 lastrun 1798579239
 listed 1798578688
 full 1798544054
@@ -433,7 +433,7 @@ issue ab575448-da77-48f5-bed8-e08f9cc10847 49 7369447960
  title 858053e41eec5b8a75d7db4582e9da8c
  body e3b0c44298fc1c149afbf4c8996fb924
  state closed completed
- labels live-two
+ labels live-desk live-two
  assignees
  header e3b0c44298fc1c149afbf4c8996fb924
  rtotal 0
